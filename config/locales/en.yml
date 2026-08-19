@@ -742,6 +742,20 @@ en:
       reset: Reset
       search: Search
       title: IP rules
+    moderation_subscriptions:
+      add_new: Add subscription
+      advisories_count:
+        one: "%{count} advisory"
+        other: "%{count} advisories"
+      list_actions:
+        accept: Subscribed as an allow-list
+        default: Advised actions decided by list
+        reject: Subscribed as a block-list
+      policies:
+        apply_advisories: Automatically applies advisories
+        apply_advisories_safely: Automatically applies advisories that do not break relationships
+        apply_retractions: Automatically applies retractions
+      title: Moderation subscriptions
     relationships:
       title: "%{acct}'s relationships"
     relays:

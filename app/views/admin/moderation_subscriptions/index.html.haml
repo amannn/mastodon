@@ -1,0 +1,13 @@
+- content_for :page_title do
+  = t('admin.moderation_subscriptions.title')
+
+- content_for :heading_actions do
+  = link_to t('admin.moderation_subscriptions.add_new'), new_admin_moderation_subscription_path, class: 'button', id: 'add-subscription-button'
+
+%hr.spacer/
+
+- if @moderation_subscriptions.empty?
+  .muted-hint.center-text
+    = t 'admin.moderation_subscriptions.empty'
+- else
+  = render partial: 'moderation_subscription', collection: @moderation_subscriptions
